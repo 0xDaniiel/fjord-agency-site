@@ -34,7 +34,13 @@ export function Navbar() {
     <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/80 backdrop-blur-md">
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-6">
         <Link href="/" className="flex items-center gap-2">
-          <Image src="/images/fjord.png" alt="Fjord" width={28} height={28} />
+          <Image
+            src="/images/fjord.png"
+            alt="Fjord"
+            width={28}
+            height={28}
+            style={{ width: "auto", height: "28px" }}
+          />
           <span className="text-lg font-semibold tracking-tight">Fjord</span>
         </Link>
 

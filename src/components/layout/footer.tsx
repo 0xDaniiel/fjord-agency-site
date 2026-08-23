@@ -31,6 +31,7 @@ export function Footer() {
                 alt="Fjord"
                 width={28}
                 height={28}
+                style={{ width: "auto", height: "28px" }}
               />
               <span className="text-lg font-semibold tracking-tight">
                 Fjord

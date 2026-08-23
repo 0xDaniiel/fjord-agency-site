@@ -1,0 +1,138 @@
+{
+  "Metadata": {
+    "title": "Fjord",
+    "description": "Webbutveckling, mobilappar och digital annonsering."
+  },
+  "Navbar": {
+    "services": "Tjänster",
+    "work": "Arbete",
+    "pricing": "Priser",
+    "contact": "Kontakt",
+    "getQuote": "Få en offert"
+  },
+  "Footer": {
+    "tagline": "Webbutveckling, mobilappar och digital annonsering byggt för att växa ditt företag.",
+    "servicesHeading": "Tjänster",
+    "companyHeading": "Företag",
+    "webDevelopment": "Webbutveckling",
+    "appDevelopment": "Apputveckling",
+    "digitalAds": "Digital annonsering",
+    "ourWork": "Vårt arbete",
+    "pricingLink": "Priser",
+    "contactLink": "Kontakt",
+    "rights": "Alla rättigheter förbehållna."
+  },
+  "Hero": {
+    "eyebrow": "Webb · Mobil · Digital annonsering",
+    "headline": "Vi bygger digitala produkter som får ditt företag att växa.",
+    "subtext": "Från webbplatser och mobilappar till Meta- och Google-annonskampanjer, vi hanterar strategi, design och genomförande så att du kan fokusera på att driva ditt företag.",
+    "ctaPrimary": "Få en gratis offert",
+    "ctaSecondary": "Se vårt arbete",
+    "goodMorning": "God morgon",
+    "yourDashboard": "Din översikt",
+    "thisMonth": "Denna månad",
+    "visitors": "besökare",
+    "recentActivity": "Senaste aktivitet",
+    "newOrder": "Ny order mottagen",
+    "newSignUps": "2 nya registreringar",
+    "projectDelivered": "Projekt levererat",
+    "onTime": "I tid"
+  },
+  "ServicesGrid": {
+    "heading": "Vad vi gör",
+    "subtext": "Tre tjänster, ett team allt du behöver för att lansera och växa, utan att jonglera flera byråer.",
+    "learnMore": "Läs mer"
+  },
+  "FeaturedWork": {
+    "heading": "Senaste arbete",
+    "subtext": "Några projekt vi har levererat till kunder inom webb, mobil och annonsering.",
+    "viewAll": "Se allt arbete"
+  },
+  "WorkPage": {
+    "heading": "Vårt arbete",
+    "subtext": "Ett urval av projekt inom webb, mobil och annonsering.",
+    "comingSoon": "Fler projekt kommer snart.",
+    "projectLabel": "Projekt"
+  },
+  "Testimonials": {
+    "heading": "Vad kunder säger"
+  },
+  "CtaBand": {
+    "heading": "Redo att starta ditt projekt?",
+    "subtext": "Berätta vad du bygger så återkommer vi med en gratis offert inom 24 timmar.",
+    "cta": "Få en gratis offert"
+  },
+  "CaseStudyPage": {
+    "projectLabel": "Projekt",
+    "visitLiveSite": "Besök live-sajten"
+  },
+  "PricingPage": {
+    "heading": "Priser",
+    "subtext": "Enkel prissättning för engångsprojekt och löpande tjänster. Behöver du något skräddarsytt? Hör av dig.",
+    "comingSoon": "Prisplaner kommer snart.",
+    "month": "månad",
+    "customPricing": "Anpassad prissättning",
+    "getStarted": "Kom igång"
+  },
+  "ServicesPage": {
+    "heading": "Våra tjänster",
+    "subtext": "Allt du behöver för att bygga, lansera och växa. Allt under samma tak.",
+    "webDevelopment": {
+      "title": "Webbutveckling",
+      "description": "Skräddarsydda webbplatser och webbapplikationer byggda för hastighet, konvertering och långsiktig tillväxt.",
+      "features": [
+        "Skräddarsydd design, inga mallar",
+        "Snabba, SEO-optimerade byggen",
+        "CMS-integration för enkel redigering",
+        "E-handel och bokningssystem",
+        "Löpande underhåll och support"
+      ]
+    },
+    "appDevelopment": {
+      "title": "Apputveckling",
+      "description": "Native och plattformsoberoende mobilappar utformade utifrån hur dina användare faktiskt beter sig.",
+      "features": [
+        "iOS och Android (plattformsoberoende)",
+        "UI/UX-design ingår",
+        "Publicering i App Store och Play Store",
+        "Push-notiser och analys",
+        "Support efter lansering"
+      ]
+    },
+    "digitalAds": {
+      "title": "Digital annonsering",
+      "description": "Fullständig hantering av dina annonskampanjer på de plattformar dina kunder använder.",
+      "features": [
+        "Meta- och Instagram-annonser",
+        "Google Ads och sök",
+        "TikTok-annonskampanjer",
+        "Kreativ design för annonser",
+        "Månatlig prestandarapportering"
+      ]
+    }
+  },
+  "ContactPage": {
+    "heading": "Get in touch",
+    "subtext": "Tell us about your project and we'll get back to you within 24 hours with a free quote.",
+    "name": "Name",
+    "namePlaceholder": "Your name",
+    "nameError": "Name is too short",
+    "email": "Email",
+    "emailPlaceholder": "you@example.com",
+    "emailError": "Enter a valid email",
+    "service": "Service you're interested in",
+    "servicePlaceholder": "Select a service",
+    "serviceError": "Select a service",
+    "serviceWeb": "Web Development",
+    "serviceApp": "Mobile App Development",
+    "serviceAds": "Digital Ads",
+    "serviceNotSure": "Not sure yet",
+    "message": "Project details",
+    "messagePlaceholder": "Tell us about your project, timeline, and budget...",
+    "messageError": "Tell us a bit more about your project",
+    "sending": "Sending...",
+    "sendMessage": "Send message",
+    "successMessage": "Thanks! We'll be in touch within 24 hours.",
+    "errorMessage": "Something went wrong. Please try again or email us directly."
+  }
+}

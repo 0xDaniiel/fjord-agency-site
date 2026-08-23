@@ -1,0 +1,138 @@
+{
+  "Metadata": {
+    "title": "Fjord",
+    "description": "Web development, mobile apps, and digital advertising."
+  },
+  "Navbar": {
+    "services": "Services",
+    "work": "Work",
+    "pricing": "Pricing",
+    "contact": "Contact",
+    "getQuote": "Get a quote"
+  },
+  "Footer": {
+    "tagline": "Web development, mobile apps, and digital advertising built to grow your business.",
+    "servicesHeading": "Services",
+    "companyHeading": "Company",
+    "webDevelopment": "Web Development",
+    "appDevelopment": "App Development",
+    "digitalAds": "Digital Ads",
+    "ourWork": "Our Work",
+    "pricingLink": "Pricing",
+    "contactLink": "Contact",
+    "rights": "All rights reserved."
+  },
+  "Hero": {
+    "eyebrow": "Web · Mobile · Digital Advertising",
+    "headline": "We build digital products that grow your business.",
+    "subtext": "From websites and mobile apps to Meta and Google ad campaigns, we handle the strategy, design, and execution so you can focus on running your business.",
+    "ctaPrimary": "Get a free quote",
+    "ctaSecondary": "See our work",
+    "goodMorning": "Good morning",
+    "yourDashboard": "Your dashboard",
+    "thisMonth": "This month",
+    "visitors": "visitors",
+    "recentActivity": "Recent activity",
+    "newOrder": "New order received",
+    "newSignUps": "2 new sign-ups",
+    "projectDelivered": "Project delivered",
+    "onTime": "On time"
+  },
+  "ServicesGrid": {
+    "heading": "What we do",
+    "subtext": "Three services, one team everything you need to launch and grow, without juggling multiple agencies.",
+    "learnMore": "Learn more"
+  },
+  "WorkPage": {
+    "heading": "Our Work",
+    "subtext": "A selection of projects across web, mobile, and advertising.",
+    "comingSoon": "Projects coming soon.",
+    "projectLabel": "Project"
+  },
+  "FeaturedWork": {
+    "heading": "Recent work",
+    "subtext": "A few projects we've shipped for clients across web, mobile, and advertising.",
+    "viewAll": "View all work"
+  },
+  "Testimonials": {
+    "heading": "What clients say"
+  },
+  "CtaBand": {
+    "heading": "Ready to start your project?",
+    "subtext": "Tell us what you're building and we'll get back to you with a free quote within 24 hours.",
+    "cta": "Get a free quote"
+  },
+  "CaseStudyPage": {
+    "projectLabel": "Project",
+    "visitLiveSite": "Visit live site"
+  },
+  "PricingPage": {
+    "heading": "Pricing",
+    "subtext": "Simple pricing for one-time builds and ongoing services. Need something custom? Get in touch.",
+    "comingSoon": "Pricing plans coming soon.",
+    "month": "month",
+    "customPricing": "Custom pricing",
+    "getStarted": "Get started"
+  },
+  "ServicesPage": {
+    "heading": "Our Services",
+    "subtext": "Everything you need to build, launch, and grow. All under one roof.",
+    "webDevelopment": {
+      "title": "Web Development",
+      "description": "Custom websites and web applications built for speed, conversions, and long-term growth.",
+      "features": [
+        "Custom design, no templates",
+        "Fast, SEO-optimized builds",
+        "CMS integration for easy editing",
+        "E-commerce & booking systems",
+        "Ongoing maintenance & support"
+      ]
+    },
+    "appDevelopment": {
+      "title": "Mobile App Development",
+      "description": "Native and cross-platform mobile apps designed around how your users actually behave.",
+      "features": [
+        "iOS & Android (cross-platform)",
+        "UI/UX design included",
+        "App Store & Play Store submission",
+        "Push notifications & analytics",
+        "Post-launch support"
+      ]
+    },
+    "digitalAds": {
+      "title": "Digital Ads",
+      "description": "End-to-end management of your ad campaigns across the platforms your customers use.",
+      "features": [
+        "Meta & Instagram ads",
+        "Google Ads & Search",
+        "TikTok ad campaigns",
+        "Creative design for ads",
+        "Monthly performance reporting"
+      ]
+    }
+  },
+  "ContactPage": {
+    "heading": "Get in touch",
+    "subtext": "Tell us about your project and we'll get back to you within 24 hours with a free quote.",
+    "name": "Name",
+    "namePlaceholder": "Your name",
+    "nameError": "Name is too short",
+    "email": "Email",
+    "emailPlaceholder": "you@example.com",
+    "emailError": "Enter a valid email",
+    "service": "Service you're interested in",
+    "servicePlaceholder": "Select a service",
+    "serviceError": "Select a service",
+    "serviceWeb": "Web Development",
+    "serviceApp": "Mobile App Development",
+    "serviceAds": "Digital Ads",
+    "serviceNotSure": "Not sure yet",
+    "message": "Project details",
+    "messagePlaceholder": "Tell us about your project, timeline, and budget...",
+    "messageError": "Tell us a bit more about your project",
+    "sending": "Sending...",
+    "sendMessage": "Send message",
+    "successMessage": "Thanks! We'll be in touch within 24 hours.",
+    "errorMessage": "Something went wrong. Please try again or email us directly."
+  }
+}

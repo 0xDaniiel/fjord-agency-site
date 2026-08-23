@@ -8,8 +8,8 @@ export async function POST(req: Request) {
     const { name, email, service, message } = await req.json();
 
     await resend.emails.send({
-      from: "Fjord Website <onboarding@resend.dev>", // swap to your verified domain later
-      to: "your-client-email@example.com", // replace with client's real inbox
+      from: "Fjord Website <onboarding@resend.dev>",
+      to: "dannydotdev@gmail.com",
       replyTo: email,
       subject: `New inquiry from ${name} — ${service}`,
       text: `Name: ${name}\nEmail: ${email}\nService: ${service}\n\nMessage:\n${message}`,

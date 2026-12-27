@@ -79,44 +79,49 @@
   },
   "ServicesPage": {
     "heading": "Våra tjänster",
-    "subtext": "Allt du behöver för att bygga, lansera och växa. Allt under samma tak.",
+    "subtext": "Allt du behöver för att göra lokala sökningar och sociala medier till bokade jobb.",
     "webDevelopment": {
-      "title": "Webbutveckling",
-      "description": "Skräddarsydda webbplatser och webbapplikationer byggda för hastighet, konvertering och långsiktig tillväxt.",
+      "title": "Hemsidor & landningssidor",
+      "description": "Professionella, mobilanpassade hemsidor och landningssidor som gör besökare till kundförfrågningar.",
       "features": [
-        "Skräddarsydd design, inga mallar",
-        "Snabba, SEO-optimerade byggen",
-        "CMS-integration för enkel redigering",
-        "E-handel och bokningssystem",
-        "Löpande underhåll och support"
+        "Modern, mobilanpassad design",
+        "Landningssidor för varje kampanj",
+        "Kontakt- och offertformulär",
+        "Grundläggande SEO och Google Business Profile",
+        "Snabb och säker teknisk lansering"
       ]
     },
     "appDevelopment": {
-      "title": "Apputveckling",
-      "description": "Native och plattformsoberoende mobilappar utformade utifrån hur dina användare faktiskt beter sig.",
+      "title": "Leadhantering & rapportering",
+      "description": "Varje förfrågan samlas in, organiseras och levereras direkt till dig så att ingen potentiell kund går förlorad.",
       "features": [
-        "iOS och Android (plattformsoberoende)",
-        "UI/UX-design ingår",
-        "Publicering i App Store och Play Store",
-        "Push-notiser och analys",
-        "Support efter lansering"
+        "Förfrågningar skickas direkt till din inkorg",
+        "Grundläggande CRM och leadöversikt",
+        "Automatisk uppföljning via mejl",
+        "Boknings- och offertfunktioner",
+        "Tydlig rapportering av kostnad per lead"
       ]
     },
     "digitalAds": {
-      "title": "Digital annonsering",
-      "description": "Fullständig hantering av dina annonskampanjer på de plattformar dina kunder använder.",
+      "title": "Facebook-, Instagram- & Google-annonsering",
+      "description": "Kampanjer som når potentiella kunder i ditt område när de söker efter din tjänst.",
       "features": [
-        "Meta- och Instagram-annonser",
-        "Google Ads och sök",
-        "TikTok-annonskampanjer",
-        "Kreativ design för annonser",
+        "Annonsering på Facebook och Instagram",
+        "Google Ads för lokala sökningar",
+        "Lokal målgruppsstyrning per område",
+        "Annonstexter och annonsmaterial",
         "Månatlig prestandarapportering"
       ]
     }
   },
   "ContactPage": {
-    "heading": "Get in touch",
-    "subtext": "Tell us about your project and we'll get back to you within 24 hours with a free quote.",
+    "heading": "Boka en gratis analys",
+    "subtext": "Berätta om ditt företag. Vi går igenom din hemsida och din synlighet och återkommer inom 24 timmar med tre konkreta förslag.",
+    "serviceWeb": "Hemsida / landningssida",
+    "serviceApp": "Leadhantering & CRM",
+    "serviceAds": "Annonsering på Facebook, Instagram & Google",
+    "messagePlaceholder": "Berätta om ditt företag, ditt område och vad du vill uppnå...",
+    "sendMessage": "Begär gratis analys",
     "name": "Name",
     "namePlaceholder": "Your name",
     "nameError": "Name is too short",
@@ -126,16 +131,45 @@
     "service": "Service you're interested in",
     "servicePlaceholder": "Select a service",
     "serviceError": "Select a service",
-    "serviceWeb": "Web Development",
-    "serviceApp": "Mobile App Development",
-    "serviceAds": "Digital Ads",
     "serviceNotSure": "Not sure yet",
     "message": "Project details",
-    "messagePlaceholder": "Tell us about your project, timeline, and budget...",
     "messageError": "Tell us a bit more about your project",
     "sending": "Sending...",
-    "sendMessage": "Send message",
     "successMessage": "Thanks! We'll be in touch within 24 hours.",
     "errorMessage": "Something went wrong. Please try again or email us directly."
+  },
+  "Industries": {
+    "heading": "Vilka vi hjälper",
+    "subtext": "Vi arbetar med lokala tjänsteföretag som lever på förfrågningar och bokade jobb.",
+    "items": {
+      "construction": "Byggföretag",
+      "roofing": "Takföretag",
+      "painting": "Målare",
+      "cleaning": "Städföretag",
+      "landscaping": "Trädgård & markarbeten",
+      "moving": "Flyttfirmor"
+    }
+  },
+  "HowItWorks": {
+    "heading": "Så fungerar det",
+    "subtext": "En enkel process från första kontakt till bokade jobb.",
+    "steps": [
+      {
+        "title": "Vi analyserar ditt företag",
+        "text": "Vi går igenom din hemsida, din synlighet på Google och dina sociala medier och hittar var du tappar förfrågningar."
+      },
+      {
+        "title": "Vi tar fram strategin",
+        "text": "Vi väljer rätt kanaler och når människor i ditt område som söker din tjänst."
+      },
+      {
+        "title": "Vi bygger och lanserar",
+        "text": "Vi sätter upp din landningssida, dina annonskampanjer och spårning så att varje förfrågan fångas."
+      },
+      {
+        "title": "Leads levereras till dig",
+        "text": "Förfrågningarna går direkt till dig. Vi rapporterar vad varje lead kostar och förbättrar resultatet löpande."
+      }
+    ]
   }
 }

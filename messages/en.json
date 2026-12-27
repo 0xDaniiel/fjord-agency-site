@@ -77,45 +77,50 @@
     "getStarted": "Get started"
   },
   "ServicesPage": {
-    "heading": "Our Services",
-    "subtext": "Everything you need to build, launch, and grow. All under one roof.",
+    "heading": "Our services",
+    "subtext": "Everything you need to turn local searches and social media into booked jobs.",
     "webDevelopment": {
-      "title": "Web Development",
-      "description": "Custom websites and web applications built for speed, conversions, and long-term growth.",
+      "title": "Websites & Landing Pages",
+      "description": "Professional, mobile-friendly websites and landing pages designed to turn visitors into customer enquiries.",
       "features": [
-        "Custom design, no templates",
-        "Fast, SEO-optimized builds",
-        "CMS integration for easy editing",
-        "E-commerce & booking systems",
-        "Ongoing maintenance & support"
+        "Modern, mobile-friendly design",
+        "Landing pages for each campaign",
+        "Contact and quote request forms",
+        "Basic SEO and Google Business Profile",
+        "Fast, secure technical launch"
       ]
     },
     "appDevelopment": {
-      "title": "Mobile App Development",
-      "description": "Native and cross-platform mobile apps designed around how your users actually behave.",
+      "title": "Lead Management & Reporting",
+      "description": "Every enquiry is collected, organised and delivered directly to you, so no potential customer is lost.",
       "features": [
-        "iOS & Android (cross-platform)",
-        "UI/UX design included",
-        "App Store & Play Store submission",
-        "Push notifications & analytics",
-        "Post-launch support"
+        "Enquiries sent straight to your inbox",
+        "Basic CRM and lead overview",
+        "Automated follow-up by email",
+        "Booking and quote request functionality",
+        "Clear reporting on cost per lead"
       ]
     },
     "digitalAds": {
-      "title": "Digital Ads",
-      "description": "End-to-end management of your ad campaigns across the platforms your customers use.",
+      "title": "Facebook, Instagram & Google Ads",
+      "description": "Campaigns that reach potential customers in your area when they are looking for your service.",
       "features": [
-        "Meta & Instagram ads",
-        "Google Ads & Search",
-        "TikTok ad campaigns",
-        "Creative design for ads",
+        "Facebook and Instagram advertising",
+        "Google Ads for local searches",
+        "Local targeting by area",
+        "Ad copy and creative materials",
         "Monthly performance reporting"
       ]
     }
   },
   "ContactPage": {
-    "heading": "Get in touch",
-    "subtext": "Tell us about your project and we'll get back to you within 24 hours with a free quote.",
+    "heading": "Book a free business analysis",
+    "subtext": "Tell us about your business. We'll review your website and online presence and come back within 24 hours with three concrete suggestions.",
+    "serviceWeb": "Website / landing page",
+    "serviceApp": "Lead management & CRM",
+    "serviceAds": "Facebook, Instagram & Google ads",
+    "messagePlaceholder": "Tell us about your business, your area and what you want to achieve...",
+    "sendMessage": "Request free analysis",
     "name": "Name",
     "namePlaceholder": "Your name",
     "nameError": "Name is too short",
@@ -125,16 +130,45 @@
     "service": "Service you're interested in",
     "servicePlaceholder": "Select a service",
     "serviceError": "Select a service",
-    "serviceWeb": "Web Development",
-    "serviceApp": "Mobile App Development",
-    "serviceAds": "Digital Ads",
     "serviceNotSure": "Not sure yet",
     "message": "Project details",
-    "messagePlaceholder": "Tell us about your project, timeline, and budget...",
     "messageError": "Tell us a bit more about your project",
     "sending": "Sending...",
-    "sendMessage": "Send message",
     "successMessage": "Thanks! We'll be in touch within 24 hours.",
     "errorMessage": "Something went wrong. Please try again or email us directly."
+  },
+  "Industries": {
+    "heading": "Who we help",
+    "subtext": "We work with local service businesses that live on enquiries and booked jobs.",
+    "items": {
+      "construction": "Construction companies",
+      "roofing": "Roofing companies",
+      "painting": "Painters",
+      "cleaning": "Cleaning companies",
+      "landscaping": "Landscaping & gardening",
+      "moving": "Moving companies"
+    }
+  },
+  "HowItWorks": {
+    "heading": "How it works",
+    "subtext": "A simple process from first contact to booked jobs.",
+    "steps": [
+      {
+        "title": "We analyse your business",
+        "text": "We review your website, your Google presence and your social media, and find where you're losing enquiries."
+      },
+      {
+        "title": "We build the strategy",
+        "text": "We choose the right channels and reach people in your area who are looking for your service."
+      },
+      {
+        "title": "We build and launch",
+        "text": "We set up your landing page, ad campaigns and tracking, so every enquiry is captured."
+      },
+      {
+        "title": "Leads delivered to you",
+        "text": "Enquiries go straight to you. We report what each lead costs and keep improving the results."
+      }
+    ]
   }
 }

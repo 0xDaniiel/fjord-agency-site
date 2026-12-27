@@ -1,7 +1,23 @@
 {
   "Metadata": {
     "title": "Fjord",
-    "description": "Webbutveckling, mobilappar och digital annonsering."
+    "description": "Vi hjälper lokala tjänsteföretag att få fler kunder genom annonsering på Facebook, Instagram och Google."
+  },
+  "Hero": {
+    "eyebrow": "Leadgenerering för lokala tjänsteföretag",
+    "headline": "Fler kunder. Fler bokningar. Starkare företag.",
+    "subtext": "Vi hjälper tjänsteföretag att få fler förfrågningar och bokade jobb genom annonsering på Facebook, Instagram och Google.",
+    "ctaPrimary": "Boka en gratis analys",
+    "ctaSecondary": "Så fungerar det",
+    "goodMorning": "God morgon",
+    "yourDashboard": "Dina leads",
+    "thisMonth": "Denna månad",
+    "visitors": "nya leads",
+    "recentActivity": "Senaste aktivitet",
+    "newOrder": "Ny offertförfrågan",
+    "newSignUps": "2 nya bokningar",
+    "projectDelivered": "Ny lead",
+    "onTime": "Just nu"
   },
   "Navbar": {
     "services": "Tjänster",
@@ -11,7 +27,7 @@
     "getQuote": "Få en offert"
   },
   "Footer": {
-    "tagline": "Webbutveckling, mobilappar och digital annonsering byggt för att växa ditt företag.",
+    "tagline": "Vi hjälper lokala tjänsteföretag att få fler kunder.",
     "servicesHeading": "Tjänster",
     "companyHeading": "Företag",
     "webDevelopment": "Webbutveckling",
@@ -22,30 +38,15 @@
     "contactLink": "Kontakt",
     "rights": "Alla rättigheter förbehållna."
   },
-  "Hero": {
-    "eyebrow": "Webb · Mobil · Digital annonsering",
-    "headline": "Vi bygger digitala produkter som får ditt företag att växa.",
-    "subtext": "Från webbplatser och mobilappar till Meta- och Google-annonskampanjer, vi hanterar strategi, design och genomförande så att du kan fokusera på att driva ditt företag.",
-    "ctaPrimary": "Få en gratis offert",
-    "ctaSecondary": "Se vårt arbete",
-    "goodMorning": "God morgon",
-    "yourDashboard": "Din översikt",
-    "thisMonth": "Denna månad",
-    "visitors": "besökare",
-    "recentActivity": "Senaste aktivitet",
-    "newOrder": "Ny order mottagen",
-    "newSignUps": "2 nya registreringar",
-    "projectDelivered": "Projekt levererat",
-    "onTime": "I tid"
-  },
+
   "ServicesGrid": {
     "heading": "Vad vi gör",
-    "subtext": "Tre tjänster, ett team allt du behöver för att lansera och växa, utan att jonglera flera byråer.",
+    "subtext": "Allt du behöver för att göra lokala sökningar och sociala medier till bokade jobb.",
     "learnMore": "Läs mer"
   },
   "FeaturedWork": {
     "heading": "Senaste arbete",
-    "subtext": "Några projekt vi har levererat till kunder inom webb, mobil och annonsering.",
+    "subtext": "Några projekt vi har byggt.",
     "viewAll": "Se allt arbete"
   },
   "WorkPage": {
@@ -58,9 +59,9 @@
     "heading": "Vad kunder säger"
   },
   "CtaBand": {
-    "heading": "Redo att starta ditt projekt?",
-    "subtext": "Berätta vad du bygger så återkommer vi med en gratis offert inom 24 timmar.",
-    "cta": "Få en gratis offert"
+    "heading": "Vill du ha fler kunder?",
+    "subtext": "Boka en gratis analys. Vi går igenom din hemsida och din synlighet och ger dig tre konkreta förbättringsförslag.",
+    "cta": "Boka gratis analys"
   },
   "CaseStudyPage": {
     "projectLabel": "Projekt",
@@ -68,9 +69,11 @@
   },
   "PricingPage": {
     "heading": "Priser",
-    "subtext": "Enkel prissättning för engångsprojekt och löpande tjänster. Behöver du något skräddarsytt? Hör av dig.",
+    "subtext": "Engångskostnad för uppstart och en tydlig månadsavgift för löpande arbete. Alla paket är byggda för att ge dig fler kundförfrågningar.",
     "comingSoon": "Prisplaner kommer snart.",
     "month": "månad",
+    "setup": "uppstart",
+    "vatNote": "Priser exklusive moms. Annonsbudget betalas separat av kunden direkt till Google eller Meta.",
     "customPricing": "Anpassad prissättning",
     "getStarted": "Kom igång"
   },

@@ -1,7 +1,23 @@
 {
   "Metadata": {
     "title": "Fjord",
-    "description": "Web development, mobile apps, and digital advertising."
+    "description": "We help local service businesses get more customers through Facebook, Instagram and Google advertising."
+  },
+  "Hero": {
+    "eyebrow": "Lead generation for local service businesses",
+    "headline": "More customers. More bookings. Stronger businesses.",
+    "subtext": "We help service businesses get more enquiries and booked jobs through Facebook, Instagram and Google advertising.",
+    "ctaPrimary": "Book a free business analysis",
+    "ctaSecondary": "See how it works",
+    "goodMorning": "Good morning",
+    "yourDashboard": "Your leads",
+    "thisMonth": "This month",
+    "visitors": "new leads",
+    "recentActivity": "Recent activity",
+    "newOrder": "New quote request",
+    "newSignUps": "2 new bookings",
+    "projectDelivered": "New lead",
+    "onTime": "Just now"
   },
   "Navbar": {
     "services": "Services",
@@ -11,7 +27,7 @@
     "getQuote": "Get a quote"
   },
   "Footer": {
-    "tagline": "Web development, mobile apps, and digital advertising built to grow your business.",
+    "tagline": "We help local service businesses get more customers.",
     "servicesHeading": "Services",
     "companyHeading": "Company",
     "webDevelopment": "Web Development",
@@ -22,25 +38,9 @@
     "contactLink": "Contact",
     "rights": "All rights reserved."
   },
-  "Hero": {
-    "eyebrow": "Web · Mobile · Digital Advertising",
-    "headline": "We build digital products that grow your business.",
-    "subtext": "From websites and mobile apps to Meta and Google ad campaigns, we handle the strategy, design, and execution so you can focus on running your business.",
-    "ctaPrimary": "Get a free quote",
-    "ctaSecondary": "See our work",
-    "goodMorning": "Good morning",
-    "yourDashboard": "Your dashboard",
-    "thisMonth": "This month",
-    "visitors": "visitors",
-    "recentActivity": "Recent activity",
-    "newOrder": "New order received",
-    "newSignUps": "2 new sign-ups",
-    "projectDelivered": "Project delivered",
-    "onTime": "On time"
-  },
   "ServicesGrid": {
     "heading": "What we do",
-    "subtext": "Three services, one team everything you need to launch and grow, without juggling multiple agencies.",
+    "subtext": "Everything you need to turn local searches and social media into booked jobs.",
     "learnMore": "Learn more"
   },
   "WorkPage": {
@@ -51,16 +51,16 @@
   },
   "FeaturedWork": {
     "heading": "Recent work",
-    "subtext": "A few projects we've shipped for clients across web, mobile, and advertising.",
+    "subtext": "A few projects we've built.",
     "viewAll": "View all work"
   },
   "Testimonials": {
     "heading": "What clients say"
   },
   "CtaBand": {
-    "heading": "Ready to start your project?",
-    "subtext": "Tell us what you're building and we'll get back to you with a free quote within 24 hours.",
-    "cta": "Get a free quote"
+    "heading": "Want more customers?",
+    "subtext": "Book a free business analysis. We'll review your website and online presence and give you three concrete suggestions.",
+    "cta": "Book a free analysis"
   },
   "CaseStudyPage": {
     "projectLabel": "Project",
@@ -68,7 +68,9 @@
   },
   "PricingPage": {
     "heading": "Pricing",
-    "subtext": "Simple pricing for one-time builds and ongoing services. Need something custom? Get in touch.",
+    "subtext": "A one-time setup plus a simple monthly fee for ongoing work. Every package is built to get you more enquiries.",
+    "setup": "setup",
+    "vatNote": "Prices exclude VAT. Advertising budgets are paid separately by the customer directly to Google or Meta.",
     "comingSoon": "Pricing plans coming soon.",
     "month": "month",
     "customPricing": "Custom pricing",

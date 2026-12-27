@@ -89,7 +89,7 @@ export function Hero() {
               nativeButton={false}
               variant="outline"
               size="lg"
-              render={<Link href="/work">{t("ctaSecondary")}</Link>}
+              render={<Link href="/#how-it-works">{t("ctaSecondary")}</Link>}
             />
           </motion.div>
         </div>
@@ -146,7 +146,7 @@ export function Hero() {
                     {t("thisMonth")}
                   </p>
                   <p className="mt-1 text-xl font-semibold">
-                    <AnimatedCounter target={12480} /> {t("visitors")}
+                    <AnimatedCounter target={48} /> {t("visitors")}
                   </p>
                   <div className="mt-2 flex h-12 items-end gap-1.5">
                     {bars.map((height, i) => (

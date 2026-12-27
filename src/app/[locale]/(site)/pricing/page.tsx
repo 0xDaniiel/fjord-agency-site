@@ -15,6 +15,7 @@ type PricingPlan = {
   nameSv?: string;
   category?: string;
   price?: number;
+  setupPrice?: number;
   currency?: string;
   billingPeriod?: "one-time" | "monthly";
   description?: string;
@@ -100,7 +101,10 @@ export default function PricingPage() {
                 {plan.price != null ? (
                   <>
                     <span className="text-3xl font-semibold">
-                      {plan.price.toLocaleString()} {plan.currency ?? "SEK"}
+                      {plan.price.toLocaleString(
+                        locale === "sv" ? "sv-SE" : "en-US",
+                      )}{" "}
+                      {plan.currency ?? "SEK"}
                     </span>
                     {plan.billingPeriod === "monthly" && (
                       <span
@@ -112,6 +116,17 @@ export default function PricingPage() {
                       >
                         /{t("month")}
                       </span>
+                    )}
+                    {plan.setupPrice != null && (
+                      <p
+                        className={`mt-1 text-sm ${plan.highlighted ? "text-primary-foreground/80" : "text-muted-foreground"}`}
+                      >
+                        +{" "}
+                        {plan.setupPrice.toLocaleString(
+                          locale === "sv" ? "sv-SE" : "en-US",
+                        )}{" "}
+                        {plan.currency ?? "SEK"} {t("setup")}
+                      </p>
                     )}
                   </>
                 ) : (
@@ -156,6 +171,9 @@ export default function PricingPage() {
           );
         })}
       </div>
+      <p className="mx-auto mt-8 max-w-5xl text-center text-xs text-muted-foreground">
+        {t("vatNote")}
+      </p>
     </div>
   );
 }

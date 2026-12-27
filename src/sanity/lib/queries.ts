@@ -42,17 +42,7 @@ export const testimonialsQuery = `*[_type == "testimonial"] {
   authorPhoto
 }`;
 
-export const pricingPlansQuery = `*[_type == "pricingPlan"] | order(price asc) {
-  _id,
-  name,
-  nameSv,
-  category,
-  price,
-  currency,
-  billingPeriod,
-  description,
-  descriptionSv,
-  features,
-  featuresSv,
-  highlighted
+export const pricingPlansQuery = `*[_type == "pricingPlan"] | order(coalesce(setupPrice, price) asc) {
+  _id, name, nameSv, category, price, setupPrice, currency, billingPeriod,
+  description, descriptionSv, features, featuresSv, highlighted
 }`;

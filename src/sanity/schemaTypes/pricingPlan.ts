@@ -34,6 +34,12 @@ export const pricingPlanType = defineType({
       type: "number",
     }),
     defineField({
+      name: "setupPrice",
+      title: "One-time setup price",
+      type: "number",
+      description: "Optional. Shown as '+ X setup' next to a monthly price.",
+    }),
+    defineField({
       name: "currency",
       title: "Currency",
       type: "string",

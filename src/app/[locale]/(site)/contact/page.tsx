@@ -7,6 +7,7 @@ import { zodResolver } from "@hookform/resolvers/zod";
 import { z } from "zod";
 import { Button } from "@/components/ui/button";
 import { useTranslations } from "next-intl";
+import { Link } from "@/i18n/navigation";
 
 export default function ContactPage() {
   const t = useTranslations("ContactPage");
@@ -148,6 +149,15 @@ export default function ContactPage() {
             {status === "submitting" ? t("sending") : t("sendMessage")}
           </Button>
 
+          <p className="text-xs text-muted-foreground">
+            {t.rich("privacyNote", {
+              link: (chunks) => (
+                <Link href="/privacy" className="underline hover:text-primary">
+                  {chunks}
+                </Link>
+              ),
+            })}
+          </p>
           {status === "success" && (
             <p className="text-sm text-primary">{t("successMessage")}</p>
           )}

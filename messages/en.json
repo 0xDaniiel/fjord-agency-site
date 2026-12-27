@@ -36,7 +36,8 @@
     "ourWork": "Our Work",
     "pricingLink": "Pricing",
     "contactLink": "Contact",
-    "rights": "All rights reserved."
+    "rights": "All rights reserved.",
+    "privacy": "Privacy policy"
   },
   "ServicesGrid": {
     "heading": "What we do",
@@ -135,7 +136,8 @@
     "messageError": "Tell us a bit more about your project",
     "sending": "Sending...",
     "successMessage": "Thanks! We'll be in touch within 24 hours.",
-    "errorMessage": "Something went wrong. Please try again or email us directly."
+    "errorMessage": "Something went wrong. Please try again or email us directly.",
+    "privacyNote": "We only use your details to answer your enquiry. Read our <link>privacy policy</link>."
   },
   "Industries": {
     "heading": "Who we help",
@@ -168,6 +170,44 @@
       {
         "title": "Leads delivered to you",
         "text": "Enquiries go straight to you. We report what each lead costs and keep improving the results."
+      }
+    ]
+  },
+  "Privacy": {
+    "heading": "Privacy policy",
+    "updated": "Last updated: [date]",
+    "sections": [
+      {
+        "title": "Who is responsible",
+        "body": "[Company name] ([org. no.]) (\"Fjord Agency\", \"we\") is the data controller for personal data collected through this website. Contact: [email address]."
+      },
+      {
+        "title": "What we collect",
+        "body": "When you use the contact form we collect your name, email address, the service you are interested in and the message you write. We don't ask for more than we need. Our hosting provider also processes technical data such as your IP address in server logs to keep the site secure and running."
+      },
+      {
+        "title": "Why we use your data",
+        "body": "We use your details to answer your enquiry and prepare a quote. Our legal bases are our legitimate interest in answering business enquiries (GDPR Art. 6(1)(f)) and steps taken at your request before entering a contract (Art. 6(1)(b))."
+      },
+      {
+        "title": "Who we share it with",
+        "body": "Resend (USA) delivers the form message to us by email. Vercel (USA) hosts the website. Sanity stores the website's content only, not form submissions. These providers process data on our behalf under data processing agreements, and transfers outside the EU/EEA rely on the safeguards GDPR requires, such as standard contractual clauses. We never sell your data."
+      },
+      {
+        "title": "How long we keep it",
+        "body": "We keep enquiries for as long as needed to handle your request and normally delete them within [24] months if no customer relationship follows. If you become a customer, we keep the information required for contracts and bookkeeping under Swedish law."
+      },
+      {
+        "title": "Cookies",
+        "body": "The website does not use advertising or analytics cookies. A small functional cookie may be set to remember your language choice. If we add analytics or advertising tools, we will ask for your consent and update this policy."
+      },
+      {
+        "title": "Your rights",
+        "body": "You have the right to request access to, correction or deletion of your data, to restrict or object to processing, and to receive your data in a portable format. Contact us and we will help you. You can also complain to the Swedish Authority for Privacy Protection (IMY), imy.se."
+      },
+      {
+        "title": "Changes",
+        "body": "We may update this policy. The latest version is always available on this page."
       }
     ]
   }

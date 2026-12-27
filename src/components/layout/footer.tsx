@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import { Link } from "@/i18n/navigation";
 import Image from "next/image";
 import { useTranslations } from "next-intl";
 
@@ -61,8 +61,13 @@ export function Footer() {
           ))}
         </div>
 
-        <div className="mt-12 border-t border-border/40 pt-8 text-sm text-muted-foreground">
-          &copy; {new Date().getFullYear()} Fjord. {t("rights")}
+        <div className="mt-12 flex flex-col gap-3 border-t border-border/40 pt-8 text-sm text-muted-foreground sm:flex-row sm:items-center sm:justify-between">
+          <p>
+            &copy; {new Date().getFullYear()} Fjord. {t("rights")}
+          </p>
+          <Link href="/privacy" className="hover:text-primary">
+            {t("privacy")}
+          </Link>
         </div>
       </div>
     </footer>

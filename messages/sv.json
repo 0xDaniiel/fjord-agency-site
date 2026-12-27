@@ -36,7 +36,8 @@
     "ourWork": "Vårt arbete",
     "pricingLink": "Priser",
     "contactLink": "Kontakt",
-    "rights": "Alla rättigheter förbehållna."
+    "rights": "Alla rättigheter förbehållna.",
+    "privacy": "Integritetspolicy"
   },
 
   "ServicesGrid": {
@@ -136,7 +137,8 @@
     "messageError": "Tell us a bit more about your project",
     "sending": "Sending...",
     "successMessage": "Thanks! We'll be in touch within 24 hours.",
-    "errorMessage": "Something went wrong. Please try again or email us directly."
+    "errorMessage": "Something went wrong. Please try again or email us directly.",
+    "privacyNote": "Vi använder bara dina uppgifter för att besvara din förfrågan. Läs vår <link>integritetspolicy</link>."
   },
   "Industries": {
     "heading": "Vilka vi hjälper",
@@ -169,6 +171,44 @@
       {
         "title": "Leads levereras till dig",
         "text": "Förfrågningarna går direkt till dig. Vi rapporterar vad varje lead kostar och förbättrar resultatet löpande."
+      }
+    ]
+  },
+  "Privacy": {
+    "heading": "Integritetspolicy",
+    "updated": "Senast uppdaterad: [datum]",
+    "sections": [
+      {
+        "title": "Personuppgiftsansvarig",
+        "body": "[Företagsnamn] ([org.nr]) (\"Fjord Agency\", \"vi\") är personuppgiftsansvarig för de personuppgifter som samlas in via den här webbplatsen. Kontakt: [e-postadress]."
+      },
+      {
+        "title": "Vilka uppgifter vi samlar in",
+        "body": "När du använder kontaktformuläret samlar vi in ditt namn, din e-postadress, vilken tjänst du är intresserad av och meddelandet du skriver. Vi frågar inte efter mer än vi behöver. Vår webbhotellsleverantör behandlar dessutom tekniska uppgifter, till exempel IP-adress, i serverloggar för att hålla webbplatsen säker och igång."
+      },
+      {
+        "title": "Varför vi behandlar uppgifterna",
+        "body": "Vi använder uppgifterna för att svara på din förfrågan och ta fram en offert. Rättslig grund är vårt berättigade intresse av att besvara affärsförfrågningar (artikel 6.1 f GDPR) samt åtgärder på din begäran innan ett avtal ingås (artikel 6.1 b GDPR)."
+      },
+      {
+        "title": "Vilka vi delar uppgifter med",
+        "body": "Resend (USA) levererar formulärmeddelandet till oss via e-post. Vercel (USA) driftar webbplatsen. Sanity lagrar endast webbplatsens innehåll, inte inskickade formulär. Leverantörerna behandlar uppgifter för vår räkning enligt personuppgiftsbiträdesavtal, och överföringar utanför EU/EES sker med de skyddsåtgärder som GDPR kräver, till exempel standardavtalsklausuler. Vi säljer aldrig dina uppgifter."
+      },
+      {
+        "title": "Hur länge vi sparar uppgifterna",
+        "body": "Vi sparar förfrågningar så länge det behövs för att hantera din förfrågan och raderar dem normalt inom [24] månader om ingen kundrelation uppstår. Om du blir kund sparar vi de uppgifter som krävs för avtal och bokföring enligt svensk lag."
+      },
+      {
+        "title": "Cookies",
+        "body": "Webbplatsen använder inga cookies för annonsering eller statistik. En liten funktionell cookie kan sättas för att komma ihåg ditt språkval. Om vi lägger till verktyg för statistik eller annonsering ber vi om ditt samtycke och uppdaterar den här policyn."
+      },
+      {
+        "title": "Dina rättigheter",
+        "body": "Du har rätt att begära tillgång till, rättelse eller radering av dina uppgifter, att begära begränsning av eller invända mot behandlingen och att få ut dina uppgifter i ett portabelt format. Kontakta oss så hjälper vi dig. Du kan också lämna klagomål till Integritetsskyddsmyndigheten (IMY), imy.se."
+      },
+      {
+        "title": "Ändringar",
+        "body": "Vi kan uppdatera den här policyn. Den senaste versionen finns alltid på den här sidan."
       }
     ]
   }

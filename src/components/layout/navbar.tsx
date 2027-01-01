@@ -5,17 +5,10 @@ import { useState } from "react";
 import Image from "next/image";
 import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { usePathname, useRouter } from "@/i18n/navigation";
-import { useParams } from "next/navigation";
-import { GB, SE } from "country-flag-icons/react/3x2";
 import { useTranslations } from "next-intl";
 
 export function Navbar() {
   const [open, setOpen] = useState(false);
-  const pathname = usePathname();
-  const router = useRouter();
-  const params = useParams();
-  const currentLocale = params.locale as string;
   const t = useTranslations("Navbar");
 
   const links = [
@@ -24,11 +17,6 @@ export function Navbar() {
     { href: "/pricing", label: t("pricing") },
     { href: "/contact", label: t("contact") },
   ];
-
-  function switchLocale(locale: string) {
-    if (locale === currentLocale) return;
-    router.replace(pathname, { locale });
-  }
 
   return (
     <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/80 backdrop-blur-md">
@@ -57,30 +45,6 @@ export function Navbar() {
         </nav>
 
         <div className="hidden items-center gap-4 md:flex">
-          <div className="flex items-center gap-1 rounded-full bg-accent/50 p-1 text-xs font-medium">
-            <button
-              onClick={() => switchLocale("en")}
-              className={`flex items-center gap-1.5 cursor-pointer rounded-full px-2.5 py-1 transition-colors ${
-                currentLocale === "en"
-                  ? "bg-background shadow-sm"
-                  : "text-muted-foreground"
-              }`}
-            >
-              <GB className="h-3 w-4 rounded-sm" />
-              EN
-            </button>
-            <button
-              onClick={() => switchLocale("sv")}
-              className={`flex items-center gap-1.5 cursor-pointer rounded-full px-2.5 py-1 transition-colors ${
-                currentLocale === "sv"
-                  ? "bg-background shadow-sm"
-                  : "text-muted-foreground"
-              }`}
-            >
-              <SE className="h-3 w-4 rounded-sm" />
-              SV
-            </button>
-          </div>
 
           <Button
             nativeButton={false}
@@ -91,7 +55,7 @@ export function Navbar() {
         <button
           className="md:hidden"
           onClick={() => setOpen(!open)}
-          aria-label="Toggle menu"
+          aria-label="Öppna meny"
         >
           {open ? <X size={22} /> : <Menu size={22} />}
         </button>
@@ -110,30 +74,6 @@ export function Navbar() {
             </Link>
           ))}
 
-          <div className="mt-2 flex items-center gap-1 rounded-full bg-accent/50 p-1 text-xs font-medium">
-            <button
-              onClick={() => switchLocale("en")}
-              className={`flex flex-1 cursor-pointer items-center justify-center gap-1.5 rounded-full px-2.5 py-1.5 transition-colors ${
-                currentLocale === "en"
-                  ? "bg-background shadow-sm"
-                  : "text-muted-foreground"
-              }`}
-            >
-              <GB className="h-3 w-4 rounded-sm" />
-              EN
-            </button>
-            <button
-              onClick={() => switchLocale("sv")}
-              className={`flex flex-1 cursor-pointer items-center justify-center gap-1.5 rounded-full px-2.5 py-1.5 transition-colors ${
-                currentLocale === "sv"
-                  ? "bg-background shadow-sm"
-                  : "text-muted-foreground"
-              }`}
-            >
-              <SE className="h-3 w-4 rounded-sm" />
-              SV
-            </button>
-          </div>
 
           <Button
             nativeButton={false}

@@ -48,6 +48,7 @@
   "FeaturedWork": {
     "heading": "Senaste arbete",
     "subtext": "Några projekt vi har byggt.",
+    "projectLabel": "Projekt",
     "viewAll": "Se allt arbete"
   },
   "WorkPage": {
@@ -123,21 +124,21 @@
     "serviceAds": "Annonsering på Facebook, Instagram & Google",
     "messagePlaceholder": "Berätta om ditt företag, ditt område och vad du vill uppnå...",
     "sendMessage": "Begär gratis analys",
-    "name": "Name",
-    "namePlaceholder": "Your name",
-    "nameError": "Name is too short",
-    "email": "Email",
-    "emailPlaceholder": "you@example.com",
-    "emailError": "Enter a valid email",
-    "service": "Service you're interested in",
-    "servicePlaceholder": "Select a service",
-    "serviceError": "Select a service",
-    "serviceNotSure": "Not sure yet",
-    "message": "Project details",
-    "messageError": "Tell us a bit more about your project",
-    "sending": "Sending...",
-    "successMessage": "Thanks! We'll be in touch within 24 hours.",
-    "errorMessage": "Something went wrong. Please try again or email us directly.",
+    "name": "Namn",
+    "namePlaceholder": "Ditt namn",
+    "nameError": "Ange ditt namn (minst två tecken)",
+    "email": "E-post",
+    "emailPlaceholder": "namn@exempel.se",
+    "emailError": "Ange en giltig e-postadress",
+    "service": "Vilken tjänst är du intresserad av?",
+    "servicePlaceholder": "Välj en tjänst",
+    "serviceError": "Välj en tjänst",
+    "serviceNotSure": "Vet inte ännu",
+    "message": "Om ditt projekt",
+    "messageError": "Berätta lite mer om ditt projekt (minst tio tecken)",
+    "sending": "Skickar...",
+    "successMessage": "Tack! Vi hör av oss inom 24 timmar.",
+    "errorMessage": "Något gick fel. Försök igen eller mejla oss direkt.",
     "privacyNote": "Vi använder bara dina uppgifter för att besvara din förfrågan. Läs vår <link>integritetspolicy</link>."
   },
   "Industries": {
@@ -174,6 +175,10 @@
       }
     ]
   },
+  "NotFound": {
+    "heading": "Sidan kunde inte hittas",
+    "back": "Till startsidan"
+  },
   "Privacy": {
     "heading": "Integritetspolicy",
     "updated": "Senast uppdaterad: [datum]",
@@ -200,7 +205,7 @@
       },
       {
         "title": "Cookies",
-        "body": "Webbplatsen använder inga cookies för annonsering eller statistik. En liten funktionell cookie kan sättas för att komma ihåg ditt språkval. Om vi lägger till verktyg för statistik eller annonsering ber vi om ditt samtycke och uppdaterar den här policyn."
+        "body": "Webbplatsen använder inga cookies för annonsering eller statistik. Om vi lägger till verktyg för statistik eller annonsering ber vi om ditt samtycke och uppdaterar den här policyn."
       },
       {
         "title": "Dina rättigheter",

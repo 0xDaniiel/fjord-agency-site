@@ -53,6 +53,7 @@
   "FeaturedWork": {
     "heading": "Recent work",
     "subtext": "A few projects we've built.",
+    "projectLabel": "Project",
     "viewAll": "View all work"
   },
   "Testimonials": {
@@ -172,6 +173,10 @@
         "text": "Enquiries go straight to you. We report what each lead costs and keep improving the results."
       }
     ]
+  },
+  "NotFound": {
+    "heading": "Page not found",
+    "back": "Back to home"
   },
   "Privacy": {
     "heading": "Privacy policy",

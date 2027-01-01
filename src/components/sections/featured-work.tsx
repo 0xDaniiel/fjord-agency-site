@@ -78,12 +78,11 @@ export async function FeaturedWork() {
                   />
                 ) : (
                   <div className="flex h-full items-center justify-center text-sm text-muted-foreground">
-                    No image
                   </div>
                 )}
               </div>
               <p className="mt-4 text-xs font-medium uppercase tracking-wide text-muted-foreground">
-                {project.services?.[0] ?? "Project"}
+                {project.services?.[0] ?? t("projectLabel")}
               </p>
               <h3 className="mt-1 text-lg font-medium">{project.title}</h3>
               <p className="mt-1 text-sm text-muted-foreground">

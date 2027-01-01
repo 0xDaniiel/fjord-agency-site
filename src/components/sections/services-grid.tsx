@@ -124,7 +124,11 @@ export function ServicesGrid({ services }: { services: Service[] }) {
                 <div className="flex-1">
                   <ServicePanel
                     src={imageSrc}
-                    alt={service.title}
+                    alt={
+                      locale === "sv" && service.titleSv
+                        ? service.titleSv
+                        : service.title
+                    }
                     fromLeft={!reversed}
                   />
                 </div>

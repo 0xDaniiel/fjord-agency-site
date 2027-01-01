@@ -1,6 +1,6 @@
 # Fjord — Agency Website
 
-A modern, bilingual marketing website for a digital agency offering web development, mobile app development, and digital advertising services.
+A modern, marketing website for a digital agency offering web development, mobile app development, and digital advertising services.
 
 ## Features
 
